@@ -1,0 +1,13 @@
+<idea-plugin>
+  <id>dev.srikur.passwordFromCommand</id>
+  <name>Password from Command</name>
+  <vendor>srikur</vendor>
+  <version>0.1.0</version>
+  <idea-version since-build="263.7307" until-build="263.*"/>
+  <description>Fetch a fresh JDBC password from a locally approved shell command when connecting to a database.</description>
+  <depends>com.intellij.modules.platform</depends>
+  <depends>com.intellij.database</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <database.connectionInterceptor implementation="dev.srikur.db.CommandAuthProvider"/>
+  </extensions>
+</idea-plugin>
